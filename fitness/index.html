@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sasha Cruz · Fitness coach</title>
+  <meta name="description" content="Train with Sasha. Find workouts, upcoming classes, and the weekly newsletter.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="newsletter.js"></script>
+  <script defer src="workouts.js"></script>
+</head>
+<body>
+  <!-- Demo links use example.com. Replace each href and remove its sample title. -->
+  <main>
+    <header>
+      <img class="portrait" src="assets/coach.webp" alt="Sasha Cruz">
+      <h1>Sasha Cruz</h1>
+      <p>Fitness coach</p>
+      <nav class="socials" aria-label="Social links">
+        <a href="https://example.com/?demo=instagram" title="Sample destination" aria-label="Instagram"><img class="icon" src="assets/instagram-ffffff.svg" alt=""></a>
+        <a href="https://example.com/?demo=tiktok" title="Sample destination" aria-label="TikTok"><img class="icon" src="assets/tiktok-ffffff.svg" alt=""></a>
+        <a href="https://example.com/?demo=x" title="Sample destination" aria-label="X"><img class="icon" src="assets/x-ffffff.svg" alt=""></a>
+        <a href="https://example.com/?demo=facebook" title="Sample destination" aria-label="Facebook"><img class="icon" src="assets/facebook-ffffff.svg" alt=""></a>
+        <a href="https://example.com/?demo=globe" title="Sample destination" aria-label="Website"><img class="icon" src="assets/globe-ffffff.svg" alt=""></a>
+      </nav>
+      <nav class="shortcuts" aria-label="Jump to section">
+        <a href="#app">Fitness app</a>
+        <a href="#workouts">Latest workouts</a>
+        <a href="#playlist">Playlist</a>
+        <a href="#classes">HIIT classes</a>
+        <a href="#supplements">Supplements</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+    </header>
+
+    <section id="app">
+      <h2>Download my fitness app</h2>
+      <a class="light" href="https://example.com/?demo=ios" title="Sample destination"><img class="icon" src="assets/apple.svg" alt=""> Download for iOS <img class="icon" src="assets/chevron-right.svg" alt=""></a>
+      <a class="light" href="https://example.com/?demo=android" title="Sample destination"><img class="icon" src="assets/googleplay.svg" alt=""> Get it on Google Play <img class="icon" src="assets/chevron-right.svg" alt=""></a>
+    </section>
+
+    <section id="workouts" aria-label="Latest workouts">
+      <div class="heading">
+        <h2>Latest workouts</h2>
+        <a href="https://example.com/?demo=workouts" title="Sample destination">View all <img class="icon" src="assets/chevron-right-ffffff.svg" alt=""></a>
+      </div>
+      <div class="carousel" role="group" aria-label="Workout videos">
+        <!-- Replace the sample searches with your own video URLs. -->
+        <div class="slides">
+          <a href="https://www.youtube.com/results?search_query=15+minute+dumbbell+workout" title="Sample YouTube search">
+            <img src="assets/strength.webp" alt="">
+            <span>15 min</span><b aria-hidden="true">▶</b><strong>Upper<br>body</strong>
+          </a>
+          <a href="https://www.youtube.com/results?search_query=10+minute+bodyweight+leg+workout" title="Sample YouTube search">
+            <img src="assets/lunges.webp" alt="">
+            <span>10 min</span><b aria-hidden="true">▶</b><strong>Leg<br>day</strong>
+          </a>
+        </div>
+        <button type="button" aria-label="Previous workout"><img class="icon" src="assets/chevron-left-ffffff.svg" alt=""></button>
+        <button type="button" aria-label="Next workout"><img class="icon" src="assets/chevron-right-ffffff.svg" alt=""></button>
+      </div>
+    </section>
+
+    <section id="playlist">
+      <h2>My workout playlist</h2>
+      <a class="mix" href="https://open.spotify.com/search/Workout/playlists" title="Sample Spotify search">
+        <span aria-hidden="true">HIIT<br>MIX</span>
+        <div><strong>Power hour</strong><small><img class="icon" src="assets/spotify-ffffff.svg" alt=""> Open in Spotify</small></div>
+        <img class="icon" src="assets/arrow-up-right.svg" alt="">
+      </a>
+    </section>
+
+    <section id="classes">
+      <div class="heading">
+        <h2>Next HIIT classes</h2>
+        <a href="https://example.com/?demo=schedule" title="Sample destination">View all <img class="icon" src="assets/chevron-right-ffffff.svg" alt=""></a>
+      </div>
+      <a class="light" href="https://example.com/?demo=class-1" title="Sample destination">
+        <time datetime="2027-06-23"><span>Jun</span>23</time>
+        <div>Tempo Studio<small>Los Angeles, CA</small></div>
+        <span>Tickets</span>
+      </a>
+      <a class="light" href="https://example.com/?demo=class-2" title="Sample destination">
+        <time datetime="2027-06-25"><span>Jun</span>25</time>
+        <div>Rise Athletic<small>San Diego, CA</small></div>
+        <span>Tickets</span>
+      </a>
+    </section>
+
+    <section id="supplements">
+      <div class="heading">
+        <h2>Favorite supplements</h2>
+        <a href="https://example.com/?demo=store" title="Sample destination">View all <img class="icon" src="assets/chevron-right-ffffff.svg" alt=""></a>
+      </div>
+      <div class="products">
+        <a href="https://example.com/?demo=vanilla" title="Sample destination"><img src="assets/vanilla.webp" alt="">Vanilla protein<small>$24.00</small></a>
+        <a href="https://example.com/?demo=cinnamon" title="Sample destination"><img src="assets/cinnamon.webp" alt="">Cinnamon protein<small>$24.00</small></a>
+      </div>
+    </section>
+
+    <section id="newsletter">
+      <h2>Newsletter</h2>
+      <p>A new workout and a few notes from my training log in your inbox every Monday.</p>
+      <!-- Set action to your newsletter provider's POST endpoint and match its field name. -->
+      <form method="post" action="" class="signup" aria-label="Newsletter">
+        <input type="email" name="email" autocomplete="email" required placeholder="name@example.com" aria-label="Email address">
+        <button type="submit">Subscribe</button>
+        <p role="status"></p>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2026 Sasha Cruz</p>
+      <a href="https://example.com/?demo=contact" title="Sample destination">Contact</a> · <a href="https://example.com/?demo=website" title="Sample destination">Website</a>
+      <p>Made with <a href="https://github.com/semnaveen/open-bio-links">OpenBioLinks</a></p>
+    </footer>
+  </main>
+</body>
+</html>

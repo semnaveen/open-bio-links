@@ -1,0 +1,73 @@
+@font-face {
+  font-family: Body;
+  src: url("assets/dm-sans.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Display;
+  src: url("assets/cormorant-garamond.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Body, sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, p, blockquote { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a, button, summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button, input { font: inherit; color: inherit; }
+button, summary { cursor: pointer; }
+img { display: block; max-width: 100%; }
+.icon { width: 1.25rem; height: 1.25rem; flex: none; }
+:focus-visible { outline: 3px solid #408aff; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+
+:root { --sand: #f6ece6; --cocoa: #67452f; }
+body { background: #eee1d8; color: var(--cocoa); }
+main { max-width: 700px; margin: auto; background: var(--sand); box-shadow: 0 0 60px #70462814; }
+header { position: relative; min-height: min(79vw, 553px); display: flex; align-items: center; justify-content: end; padding: 6% 3% 10%; isolation: isolate; }
+.portrait { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left top; z-index: -2; }
+header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 77%,var(--sand)), linear-gradient(90deg,transparent 35%, #faf1eacc 56%,#faf1eaad);
+  z-index: -1;
+}
+.identity { width: 49%; text-align: center; }
+.monogram { border-radius: 80px; border: 1.5px solid; width: 1.45em; line-height: 2; margin: 0 auto .25em; font: 500 clamp(2.35rem, 9vw, 4rem)/2 Display,serif; letter-spacing: -.16em; padding-right: .16em; color: #976c4e; }
+.identity > span { text-transform: uppercase; letter-spacing: .38em; font-size: clamp(.58rem, 1.8vw, .8rem); font-weight: 650; }
+h1, h2 { font-family: Display, serif; font-weight: 600; }
+h1 { font-size: clamp(1.86rem, 7.6vw, 3.55rem); letter-spacing: -.04em; line-height: 1; }
+.ornament { display: flex; justify-content: center; align-items: center; margin: 6% auto; color: #a47953; gap: 6px; }
+.ornament::before, .ornament::after { content: ""; height: 1px; width: 25%; background: #be9e80; }
+.identity p, .services p { line-height: 1.45; font-size: clamp(.8rem, 2.5vw, 1rem); text-wrap: balance; }
+.identity nav, footer nav { display: flex; justify-content: center; gap: 10px; margin-top: 6%; }
+nav a, .services span { display: flex; align-items: center; justify-content: center; }
+nav a { transition: transform .2s, background .2s; }
+nav a:hover { transform: translateY(-2px); background: white; }
+.identity a, footer a { width: 44px; height: 44px; border-radius: 9px; }
+.identity a, .services a, .services span { background: #fffaf6; box-shadow: 0 4px 9px #653d2221, 0 1px 3px #653d2210; }
+.services { position: relative; display: grid; gap: clamp(14px, 3vw, 20px); margin: -3% 7% 8%; }
+.services a { justify-content: start; padding: 3.8% 6% 3.8% 4%; gap: 5%; border-radius: clamp(22px,5vw,32px); background: #fcf6f2; border: 1px solid #fff9; }
+.services span { flex: none; width: 18%; aspect-ratio: 1; border-radius: 50%; }
+.services span:last-child { width: 9%; min-width: 28px; margin-left: auto; }
+.services img { width: 48%; height: auto; }
+h2 { text-transform: uppercase; font-size: clamp(1.1rem, 3.9vw, 1.6rem); }
+.services p { margin-top: 3px; }
+footer { background: #fcf6f2; border-radius: 50% 50% 0 0 / 15% 15% 0 0; text-align: center; padding: 6% 0; }
+footer h2 { letter-spacing: .12em; }
+footer .ornament { margin: 10px auto 0; max-width: 280px; }
+footer nav { margin: 2px auto 14px; }
+footer p { font-size: .82rem; }
+@media (max-width: 530px) {
+  .portrait { object-position: 23% top; }
+  .services { margin-inline: 4%; }
+  .identity nav { gap: 5px; }
+  .identity { width: 51%; }
+  header::after { background: linear-gradient(transparent 77%,var(--sand)),linear-gradient(90deg, transparent 30%, #faf1eae8 50%, #faf1eadd); }
+}

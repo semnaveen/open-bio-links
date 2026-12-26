@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lea Morgan · Style and travel</title>
+  <meta name="description" content="My daily looks, city guides and favorite finds.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="newsletter.js"></script>
+</head>
+<body>
+  <!-- Demo links use example.com. Replace each href and remove its sample title. -->
+  <main>
+    <header>
+      <details class="share">
+        <summary aria-label="Share this page"><img class="icon" src="assets/ellipsis.svg" alt=""></summary>
+        <button type="button">Copy page link</button>
+      </details>
+      <script defer src="share.js"></script>
+      <img class="cover" src="assets/cover.webp" alt="">
+      <div class="signature" aria-hidden="true">Love<br>the little<br>things ♡</div>
+      <img class="avatar" src="assets/avatar.webp" alt="Lea Morgan">
+      <h1>Lea Morgan <img class="icon" src="assets/badge-check-926742.svg" alt=""></h1>
+      <p class="topics">Fashion · Lifestyle · Travel</p>
+      <p>My everyday outfits, favorite places, and the little things that make me smile.</p>
+      <nav class="socials" aria-label="Social links">
+        <a href="https://example.com/?demo=instagram" title="Sample destination" aria-label="Instagram"><img class="icon" src="assets/instagram.svg" alt=""></a>
+        <a href="https://example.com/?demo=tiktok" title="Sample destination" aria-label="TikTok"><img class="icon" src="assets/tiktok.svg" alt=""></a>
+        <a href="https://example.com/?demo=youtube" title="Sample destination" aria-label="YouTube"><img class="icon" src="assets/youtube.svg" alt=""></a>
+        <a href="https://example.com/?demo=pinterest" title="Sample destination" aria-label="Pinterest"><img class="icon" src="assets/pinterest.svg" alt=""></a>
+        <a href="https://example.com/?demo=mail" title="Sample destination" aria-label="Email"><img class="icon" src="assets/mail.svg" alt=""></a>
+      </nav>
+    </header>
+
+    <nav class="tiles" aria-label="Explore">
+      <a href="https://example.com/?demo=style" title="Sample destination">
+        <img src="assets/style.webp" alt="">
+        <div><strong>My outfits</strong><small>Shop my looks</small><img class="icon" src="assets/chevron-right.svg" alt=""></div>
+      </a>
+      <a href="https://example.com/?demo=travel" title="Sample destination">
+        <img src="assets/travel.webp" alt="">
+        <div><strong>Travel blog</strong><small>City guides</small><img class="icon" src="assets/chevron-right.svg" alt=""></div>
+      </a>
+      <a href="https://example.com/?demo=beauty" title="Sample destination">
+        <img src="assets/beauty.webp" alt="">
+        <div><strong>Beauty picks</strong><small>My essentials</small><img class="icon" src="assets/chevron-right.svg" alt=""></div>
+      </a>
+      <a href="https://example.com/?demo=contact" title="Sample destination">
+        <img src="assets/contact.webp" alt="">
+        <div><strong>Work with me</strong><small>Partnerships</small><img class="icon" src="assets/chevron-right.svg" alt=""></div>
+      </a>
+    </nav>
+
+    <a class="feature" href="https://example.com/?demo=paris-vlog" title="Sample destination">
+      <img src="assets/paris.webp" alt="">
+      <div>
+        <small>Featured</small>
+        <h2>My latest<br>vlog</h2>
+        <p>A weekend in Paris</p>
+        <span><img class="icon" src="assets/youtube.svg" alt=""> Watch on YouTube <img class="icon" src="assets/chevron-right.svg" alt=""></span>
+      </div>
+      <b aria-hidden="true">▶</b>
+    </a>
+
+    <section aria-labelledby="shop">
+      <div class="heading">
+        <h2 id="shop">Shop my favorites</h2>
+        <a href="https://example.com/?demo=shop" title="Sample destination">View all products <img class="icon" src="assets/chevron-right-ffffff.svg" alt=""></a>
+      </div>
+      <div class="tiles">
+        <a href="https://example.com/?demo=sunglasses" title="Sample destination">
+          <img src="assets/sunglasses.webp" alt="">
+          <div><strong>Sunglasses</strong><small>$49.00</small><img class="icon" src="assets/shopping-bag-ffffff.svg" alt=""></div>
+        </a>
+        <a href="https://example.com/?demo=bag" title="Sample destination">
+          <img src="assets/bag.webp" alt="">
+          <div><strong>Handbag</strong><small>$89.00</small><img class="icon" src="assets/shopping-bag-ffffff.svg" alt=""></div>
+        </a>
+        <a href="https://example.com/?demo=perfume" title="Sample destination">
+          <img src="assets/perfume.webp" alt="">
+          <div><strong>Perfume</strong><small>$59.00</small><img class="icon" src="assets/shopping-bag-ffffff.svg" alt=""></div>
+        </a>
+        <a href="https://example.com/?demo=lipstick" title="Sample destination">
+          <img src="assets/lipstick.webp" alt="">
+          <div><strong>Lip set</strong><small>$39.00</small><img class="icon" src="assets/shopping-bag-ffffff.svg" alt=""></div>
+        </a>
+      </div>
+    </section>
+
+    <details class="newsletter">
+      <summary>
+        <img class="icon" src="assets/mail.svg" alt="">
+        <span><strong>Join my newsletter</strong><small>Style notes, travel tips, and special offers.</small></span>
+        <b>Subscribe <img class="icon" src="assets/arrow-right-ffffff.svg" alt=""></b>
+      </summary>
+      <!-- Set action to your newsletter provider's POST endpoint and match its field name. -->
+      <form method="post" action="" class="signup" aria-label="Newsletter">
+        <input type="email" name="email" autocomplete="email" required placeholder="name@example.com" aria-label="Email address">
+        <button type="submit">Subscribe</button>
+        <p role="status"></p>
+      </form>
+    </details>
+
+    <footer>
+      <h2>Lea Morgan ♡</h2>
+      <p>© 2026 All rights reserved</p>
+      <nav aria-label="Information">
+        <a href="https://example.com/?demo=privacy" title="Sample destination">Privacy</a><a href="https://example.com/?demo=terms" title="Sample destination">Terms</a><a href="https://example.com/?demo=contact" title="Sample destination">Contact</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
