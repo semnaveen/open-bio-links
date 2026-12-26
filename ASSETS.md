@@ -2,6 +2,8 @@
 
 The built-in image generation tool created the original artwork using the prompts below. Each photo was cropped where needed and encoded as WebP. The gallery thumbnails in `previews/` are browser captures of the finished HTML pages.
 
+The gallery uses [Naveen Kumar’s public GitHub avatar](https://github.com/semnaveen) in `previews/naveen.jpg`. The link preview in `previews/gallery.jpg` is a browser capture of the gallery formatted for social sharing.
+
 Fontsource fonts, Lucide icons, and Simple Icons are bundled locally with license files. Brand marks belong to their respective owners.
 
 ## Profiles
